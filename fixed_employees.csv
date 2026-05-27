@@ -1,0 +1,4 @@
+id,name,email,age,dob,department,relationship,interests,hobbies
+101,John Doe,john@example.com,30,1993-05-15,Engineering,Colleague,"Coding,Reading","Hiking,Gaming"
+102,Jane Smith,jane@example.com,28,1995-08-20,Marketing,Friend,"Travel,Music","Photography,Yoga"
+103,Bob Johnson,bob@example.com,35,1988-12-10,Sales,Manager,"Golf,Wine","Cooking,Fishing"

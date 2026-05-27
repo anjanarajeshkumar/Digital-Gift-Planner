@@ -1,0 +1,56 @@
+digraph UseCaseDiagram {
+	rankdir=LR splines=ortho
+	node [shape=box style=rounded]
+	user_personal [label="Individual User
+(Personal planner)" shape=ellipse]
+	user_corporate [label="Corporate / HR Manager
+(Organizational lead)" shape=ellipse]
+	sys_gemini [label="<<External System>>
+Gemini API
+(Google Gen AI)" shape=box style=""]
+	sys_ecommerce [label="<<External System>>
+E-commerce
+(Amazon)" shape=box style=""]
+	sys_firebase [label="<<External System>>
+Firebase
+(Auth & DB)" shape=box style=""]
+	subgraph cluster_system {
+		label="Digital Gift Planner Mobile Application"
+		style=dashed
+		uc_auth [label="Authenticate User (Login/Register)" fillcolor=lightblue shape=ellipse style=filled]
+		uc_profile [label="Manage Base Profile & Preferences" fillcolor=lightblue shape=ellipse style=filled]
+		uc_contacts [label="Manage Contacts & Occasions" fillcolor=lightblue shape=ellipse style=filled]
+		uc_recommendations [label="Generate Personalized Gift Ideas" fillcolor=lightblue shape=ellipse style=filled]
+		uc_wishlist [label="Manage Wishlist & Item Lifecycle" fillcolor=lightblue shape=ellipse style=filled]
+		uc_budgets [label="Track & Visualize Budgets (Charts)" fillcolor=lightblue shape=ellipse style=filled]
+		uc_csv [label="Import Organizational Employee CSV" fillcolor=lightblue shape=ellipse style=filled]
+		uc_auto_assign [label="Auto-Assign Corporate Gifts" fillcolor=lightblue shape=ellipse style=filled]
+		uc_teams [label="Create/Join organizational Teams" fillcolor=lightblue shape=ellipse style=filled]
+		uc_quiz [label="Complete Engagement Quiz" fillcolor=lightblue shape=ellipse style=filled]
+		uc_leaderboard [label="View Team/Corporate Leaderboard" fillcolor=lightblue shape=ellipse style=filled]
+	}
+	user_personal -> uc_auth [dir=none]
+	user_personal -> uc_profile [dir=none]
+	user_personal -> uc_contacts [dir=none]
+	user_personal -> uc_recommendations [dir=none]
+	user_personal -> uc_wishlist [dir=none]
+	user_personal -> uc_budgets [dir=none]
+	user_personal -> uc_teams [dir=none]
+	user_personal -> uc_quiz [dir=none]
+	user_personal -> uc_leaderboard [dir=none]
+	user_corporate -> uc_auth [dir=none]
+	user_corporate -> uc_csv [dir=none]
+	user_corporate -> uc_auto_assign [dir=none]
+	user_corporate -> uc_budgets [dir=none]
+	user_corporate -> uc_teams [dir=none]
+	user_corporate -> uc_leaderboard [dir=none]
+	uc_auto_assign -> uc_csv [label=<<include>> style=dashed]
+	uc_quiz -> uc_auth [label=<<include>> style=dashed]
+	uc_leaderboard -> uc_auth [label=<<include>> style=dashed]
+	uc_recommendations -> uc_wishlist [label="<<extend>>
+(condition: Optional add-to-list)" style=dashed]
+	uc_auth -> sys_firebase [dir=none]
+	uc_wishlist -> sys_firebase [dir=none]
+	uc_recommendations -> sys_gemini [dir=none]
+	uc_recommendations -> sys_ecommerce [dir=none]
+}

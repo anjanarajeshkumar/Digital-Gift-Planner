@@ -1,0 +1,5 @@
+00:00 +0: loading C:/Users/anjan/OneDrive/Desktop/Project 1/digital_gift_planner/test/services/corporate_service_test.dart
+00:00 +0: CorporateService Tests autoAssignGifts allocates budget correctly
+00:00 +1: CorporateService Tests autoAssignGifts suggests suitable gifts within budget
+00:00 +2: CorporateService Tests autoAssignGifts does not suggest over-budget gifts
+00:00 +3: All tests passed!
