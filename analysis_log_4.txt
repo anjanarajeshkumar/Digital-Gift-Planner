@@ -1,0 +1,12 @@
+Analyzing digital_gift_planner...                               
+
+   info - Unnecessary use of multiple underscores - lib\screens\corporate\team_screen.dart:309:33 - unnecessary_underscores
+   info - Statements in an if should be enclosed in a block - lib\screens\corporate\team_screen.dart:314:15 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\screens\corporate\team_screen.dart:316:15 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\screens\corporate\team_screen.dart:318:15 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\screens\engagement\group_gift_screen.dart:71:17 - curly_braces_in_flow_control_structures
+   info - Don't use 'BuildContext's across async gaps - lib\screens\engagement\group_gift_screen.dart:85:29 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\screens\engagement\group_gift_screen.dart:87:36 - use_build_context_synchronously
+   info - 'groupValue' is deprecated and shouldn't be used. Use a RadioGroup ancestor to manage group value instead. This feature was deprecated after v3.32.0-0.0.pre - lib\screens\settings\settings_screen.dart:147:7 - deprecated_member_use
+   info - 'onChanged' is deprecated and shouldn't be used. Use RadioGroup to handle value change instead. This feature was deprecated after v3.32.0-0.0.pre - lib\screens\settings\settings_screen.dart:148:7 - deprecated_member_use
+
